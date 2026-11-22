@@ -1,4 +1,4 @@
-# RPG1.md
+# RPG1
 
 Es un juego de RPG Maker MZ. Para ganar podemos actualizar la variable `$gamePlayer` para mover al jugador al otro lado del río y revisar el cofre:
 <img width="1356" height="638" alt="2026-11-22-121939_1356x638_scrot" src="https://github.com/user-attachments/assets/60531472-e0d0-4603-86ee-eeb718bbf1e9" />
