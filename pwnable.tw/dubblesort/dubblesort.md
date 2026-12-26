@@ -41,7 +41,7 @@ $ cp libc_32.so.6 libc6_2.23-0ubuntu5_i386/lib/i386-linux-gnu/libc-2.23.so
 
 El programa tiene varios bugs interesantes:
 1. El array tiene una capacidad para 8 números pero podemos especificar cualquier tamaño (stack buffer overflow)
-2. El array que contiene nombre no es inicializado a bytes nulos. Si se rellena a medias se pueden extraer leaks para calcular la base del stack y de libc.
+2. El array que contiene nombre no es inicializado a bytes nulos. Si se rellena a medias se pueden extraer leaks para calcular la base de libc.
 3. `__isoc99_scanf` NO cambia el contenido de una variable si no se introduce un valor válido. Con esto se puede mantener el canario limpio.
 
 Es un `ret2libc`. La dificultad añadida radica en que debemos tener en cuenta el `sort` a la hora de contruir la carga útil y la ROPchain.
