@@ -1,5 +1,14 @@
 # dubblesort
 
+```
+    Arch:       i386-32-little
+    RELRO:      Full RELRO
+    Stack:      Canary found
+    NX:         NX enabled
+    PIE:        PIE enabled
+    FORTIFY:    Enabled
+```
+
 Tenemos la versión de libc pero nos hace falta un `ld` válido. Sacamos la versión de libc y descargamos un paquete .deb de ubuntu que trae el enlazador:
 ```
 $ strings libc_32.so.6|grep GNU
